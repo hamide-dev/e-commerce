@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/ecommerce-platform/src",
+  "compilerOptions": {
+    "deleteOutDir": true,
+    "webpack": true,
+    "tsConfigPath": "apps/ecommerce-platform/tsconfig.app.json"
+  },
+  "monorepo": true,
+  "root": "apps/ecommerce-platform",
+  "projects": {
+    "catalogue": {
+      "type": "application",
+      "root": "apps/catalogue",
+      "entryFile": "main",
+      "sourceRoot": "apps/catalogue/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/catalogue/tsconfig.app.json"
+      }
+    },
+    "commande": {
+      "type": "application",
+      "root": "apps/commande",
+      "entryFile": "main",
+      "sourceRoot": "apps/commande/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/commande/tsconfig.app.json"
+      }
+    },
+    "ecommerce-platform": {
+      "type": "application",
+      "root": "apps/ecommerce-platform",
+      "entryFile": "main",
+      "sourceRoot": "apps/ecommerce-platform/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/ecommerce-platform/tsconfig.app.json"
+      }
+    },
+    "payement": {
+      "type": "application",
+      "root": "apps/payement",
+      "entryFile": "main",
+      "sourceRoot": "apps/payement/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/payement/tsconfig.app.json"
+      }
+    },
+    "users": {
+      "type": "application",
+      "root": "apps/users",
+      "entryFile": "main",
+      "sourceRoot": "apps/users/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/users/tsconfig.app.json"
+      }
+    }
+  }
+}
